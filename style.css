@@ -1,0 +1,140 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.links {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    gap: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 5px;
+    margin-top: 120px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 25px;
+    gap: 20px;
+}
+
+
+input[type="text"] {
+    width: min(500px, 85%);
+    padding: 13px;
+    border: 1px solid #dfe1e5;
+    border-radius: 25px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    outline: 1px solid #4285f4;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+input[type="submit"] {
+    padding: 10px 18px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+}
+
+input[type="submit"]:hover {
+    border: 1px solid #dadce0;
+}
+
+
+h2 {
+    color: #d93025;
+    font-weight: normal;
+    margin: 30px;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        margin-top: 80px;
+    }
+
+    .logo img {
+        max-width: 80%;
+        height: auto;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+.logo span {
+    color: #4285f4;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.advanced-row {
+    display: flex;
+    align-items: center;
+    width: auto;
+    max-width: 800px;
+    gap: 20px;
+}
+
+.advanced-row label {
+    width: 220px;
+    font-size: 14px;
+}
+
+.advanced-row input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    border-radius: 2px;
+}
+
+body:has(h2) form input[type="submit"] {
+    background-color: #4d90fe;
+    color: white;
+    align-self: flex-start;
+    margin-left: 240px; /* label width 220px + 20px gap, lines up with the inputs */
+}
+
+
+@media (max-width: 600px) {
+    .advanced-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .advanced-row label {
+        width: auto;
+    }
+}
